@@ -1,0 +1,15 @@
+C:\Users\valen\OneDrive\Desktop\Practicacs\obj\Debug\net9.0\Practicacs.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\valen\OneDrive\Desktop\Practicacs\obj\Debug\net9.0\Practicacs.AssemblyInfoInputs.cache
+C:\Users\valen\OneDrive\Desktop\Practicacs\obj\Debug\net9.0\Practicacs.AssemblyInfo.cs
+C:\Users\valen\OneDrive\Desktop\Practicacs\obj\Debug\net9.0\Practicacs.csproj.CoreCompileInputs.cache
+C:\Users\valen\OneDrive\Desktop\Practicacs\obj\Debug\net9.0\Practicacs.sourcelink.json
+C:\Users\valen\OneDrive\Desktop\Practicacs\bin\Debug\net9.0\Practicacs.exe
+C:\Users\valen\OneDrive\Desktop\Practicacs\bin\Debug\net9.0\Practicacs.deps.json
+C:\Users\valen\OneDrive\Desktop\Practicacs\bin\Debug\net9.0\Practicacs.runtimeconfig.json
+C:\Users\valen\OneDrive\Desktop\Practicacs\bin\Debug\net9.0\Practicacs.dll
+C:\Users\valen\OneDrive\Desktop\Practicacs\bin\Debug\net9.0\Practicacs.pdb
+C:\Users\valen\OneDrive\Desktop\Practicacs\obj\Debug\net9.0\Practicacs.dll
+C:\Users\valen\OneDrive\Desktop\Practicacs\obj\Debug\net9.0\refint\Practicacs.dll
+C:\Users\valen\OneDrive\Desktop\Practicacs\obj\Debug\net9.0\Practicacs.pdb
+C:\Users\valen\OneDrive\Desktop\Practicacs\obj\Debug\net9.0\Practicacs.genruntimeconfig.cache
+C:\Users\valen\OneDrive\Desktop\Practicacs\obj\Debug\net9.0\ref\Practicacs.dll
