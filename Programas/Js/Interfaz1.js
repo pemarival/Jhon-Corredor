@@ -1,0 +1,1 @@
+Interfaz1: prepararClase(), dictarClase(), calificarActividades()

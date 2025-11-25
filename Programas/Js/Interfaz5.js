@@ -1,0 +1,1 @@
+Interfaz5: exportarPDF(), enviarPorCorreo(correo)

@@ -1,0 +1,1 @@
+Interfaz2: finalizarCurso(), agregarLeccion(leccion)
